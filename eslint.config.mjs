@@ -1,8 +1,7 @@
-import config from '@shelf/eslint-config/typescript-no-prettier.js';
+import rules from '@shelf/eslint-config/typescript.js';
 
 export default [
-  {files: ['**/*.js', '**/*.json', '**/*.ts']},
-  ...config,
+  ...rules,
   {
     ignores: [
       '**/.circleci',
